@@ -1,0 +1,6 @@
+cd ~/Документы/project-manager-backend/
+sudo systemctl start postgresql
+source .venv/bin/activate.fish
+uv run uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+в браузере
+http://127.0.0.1:8000/docs
